@@ -1,0 +1,22 @@
+{
+  "title": "硬件学习助手",
+  "title_en": "Hardware Study Companion",
+  "modules": [
+    { "id": "00-intro", "dir": "docs/modules/00-intro", "title": "导论与学习地图", "title_en": "Introduction & Learning Map" },
+    { "id": "01-circuits", "dir": "docs/modules/01-circuits", "title": "电路基础", "title_en": "Circuit Foundations" },
+    { "id": "02-digital-logic", "dir": "docs/modules/02-digital-logic", "title": "数字逻辑设计", "title_en": "Digital Logic Design" },
+    { "id": "03-organization", "dir": "docs/modules/03-organization", "title": "计算机组成原理", "title_en": "Computer Organization" },
+    { "id": "04-architecture", "dir": "docs/modules/04-architecture", "title": "计算机体系结构", "title_en": "Computer Architecture" },
+    { "id": "05-hdl-fpga", "dir": "docs/modules/05-hdl-fpga", "title": "HDL 与数字系统工程", "title_en": "HDL & Digital Systems Engineering" },
+    { "id": "06-verification", "dir": "docs/modules/06-verification", "title": "验证与测试", "title_en": "Verification & Test" },
+    { "id": "07-ysyx-practicum", "dir": "docs/modules/07-ysyx-practicum", "title": "处理器设计实战（一生一芯式）", "title_en": "Processor Design Practicum (YSYX-style)" },
+    { "id": "08-soc", "dir": "docs/modules/08-soc", "title": "片上系统设计", "title_en": "SoC Design" },
+    { "id": "09-physical-design", "dir": "docs/modules/09-physical-design", "title": "物理设计与芯片制造", "title_en": "Physical Design & Fabrication" },
+    { "id": "10-dsa-frontiers", "dir": "docs/modules/10-dsa-frontiers", "title": "领域专用架构与前沿", "title_en": "Domain-Specific Architectures & Frontiers" }
+  ],
+  "appendix": [
+    { "id": "papers", "file": "docs/appendix/00-papers.md", "title": "论文清单", "title_en": "Paper List" },
+    { "id": "glossary", "file": "docs/appendix/01-glossary.md", "title": "术语表", "title_en": "Glossary" },
+    { "id": "tools", "file": "docs/appendix/02-tools.md", "title": "工具速查", "title_en": "Tools Reference" }
+  ]
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>硬件学习助手 / Hardware Study Companion</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <div id="overlay"></div>
+  <aside id="sidebar">
+    <div class="brand">
+      <div class="brand-title">硬件学习助手</div>
+      <div class="brand-sub">Hardware Study Companion</div>
+    </div>
+    <div class="searchbox">
+      <input id="search" type="search" placeholder="搜索章节 / 术语 / 论文…" autocomplete="off">
+      <div id="search-results" class="hidden"></div>
+    </div>
+    <nav id="toc"></nav>
+    <div class="sidebar-foot">
+      <div id="progress-info"></div>
+      <button id="reset-progress">重置进度 / Reset</button>
+    </div>
+  </aside>
+  <main id="main">
+    <header id="topbar">
+      <button id="menu-btn" aria-label="菜单 / Menu">☰</button>
+      <div id="crumbs"></div>
+      <div id="chapter-nav">
+        <button id="prev-btn">← 上一章</button>
+        <button id="next-btn">下一章 →</button>
+      </div>
+    </header>
+    <div id="scroll">
+      <article id="content"></article>
+      <footer id="foot">
+        硬件学习助手 · Hardware Study Companion —— 教材正文见 docs/ 目录，运行 node build.js 重新构建数据。
+      </footer>
+    </div>
+  </main>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
